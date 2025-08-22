@@ -11,4 +11,4 @@
 - [Material UI](https://v4.mui.com/)
 - [Chart JS](https://reactchartjs.github.io/react-chartjs-2/#/)
 
-## Made with ♥ By Kunal Sharma
+## Made by Kunal Sharma
